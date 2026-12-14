@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T08:28:02.780Z",
-  "total": 266,
+  "lastUpdated": "2026-12-14T09:02:57.667Z",
+  "total": 262,
   "sources": [
     "GitHub",
     "Hacker News",
@@ -24,7 +24,7 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 163088,
+      "stars": 163507,
       "language": "Python",
       "tags": [
         "Python",
@@ -33,7 +33,7 @@
         "claude",
         "claude-code"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -52,7 +52,7 @@
       "url": "https://github.com/Graphify-Labs/graphify",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 160366,
+      "stars": 160731,
       "language": "Python",
       "tags": [
         "Python",
@@ -61,7 +61,7 @@
         "ast",
         "claude-code"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -80,7 +80,7 @@
       "url": "https://github.com/addyosmani/agent-skills",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 124437,
+      "stars": 124653,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -89,7 +89,7 @@
         "claude-code",
         "codex"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -108,7 +108,7 @@
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 81554,
+      "stars": 81608,
       "language": "Python",
       "tags": [
         "Python",
@@ -117,7 +117,7 @@
         "antigravity",
         "automation"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -136,12 +136,12 @@
       "url": "https://github.com/colbymchenry/codegraph",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 80131,
+      "stars": 80165,
       "language": "TypeScript",
       "tags": [
         "TypeScript"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -160,12 +160,12 @@
       "url": "https://github.com/Alishahryar1/free-claude-code",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 79091,
+      "stars": 79577,
       "language": "Python",
       "tags": [
         "Python"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -184,7 +184,7 @@
       "url": "https://github.com/asgeirtj/system_prompts_leaks",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 74580,
+      "stars": 74632,
       "language": "Python",
       "tags": [
         "Python",
@@ -193,7 +193,7 @@
         "ai-prompts",
         "anthropic"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -212,7 +212,7 @@
       "url": "https://github.com/router-for-me/CLIProxyAPI",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 60572,
+      "stars": 60639,
       "language": "Go",
       "tags": [
         "Go",
@@ -221,7 +221,7 @@
         "claude-code",
         "codex"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "proxy-api",
       "categoryLabel": "🔌 API 代理/转换",
@@ -240,7 +240,7 @@
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 60407,
+      "stars": 60508,
       "language": "Python",
       "tags": [
         "Python",
@@ -249,7 +249,7 @@
         "bioinformatics",
         "chemoinformatics"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -268,12 +268,12 @@
       "url": "https://github.com/multica-ai/multica",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 60270,
+      "stars": 60392,
       "language": "Go",
       "tags": [
         "Go"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -292,7 +292,7 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 51418,
+      "stars": 51476,
       "language": "Python",
       "tags": [
         "Python",
@@ -301,7 +301,7 @@
         "ai-agent-skills",
         "ai-agents"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -320,7 +320,7 @@
       "url": "https://github.com/wshobson/agents",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 43529,
+      "stars": 43568,
       "language": "Python",
       "tags": [
         "Python",
@@ -329,7 +329,7 @@
         "ai-agents",
         "anthropic"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -348,7 +348,7 @@
       "url": "https://github.com/mksglu/context-mode",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 38204,
+      "stars": 39681,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -357,7 +357,7 @@
         "claude-code",
         "claude-code-hooks"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -376,14 +376,14 @@
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 35484,
+      "stars": 35548,
       "language": "Rust",
       "tags": [
         "Rust",
         "account-manager",
         "antigravity"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "account-manager",
       "categoryLabel": "👤 账号/配额管理",
@@ -402,7 +402,7 @@
       "url": "https://github.com/decolua/9router",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 33405,
+      "stars": 33432,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -411,7 +411,7 @@
         "anthropic",
         "chatgpt"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "proxy-api",
       "categoryLabel": "🔌 API 代理/转换",
@@ -430,7 +430,7 @@
       "url": "https://github.com/google/elephant-goldfish-model",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 26974,
+      "stars": 27085,
       "language": "Python",
       "tags": [
         "Python",
@@ -439,7 +439,7 @@
         "antigravity",
         "claude-code"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -454,11 +454,11 @@
     },
     {
       "name": "jlcodes99/cockpit-tools",
-      "description": " 🚀 通用 AI IDE 账号管��工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta",
+      "description": " 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多���号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta",
       "url": "https://github.com/jlcodes99/cockpit-tools",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 21438,
+      "stars": 21543,
       "language": "Rust",
       "tags": [
         "Rust",
@@ -467,14 +467,14 @@
         "antigravity",
         "codebuddy"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "account-manager",
       "categoryLabel": "👤 账号/配额管理",
       "categoryDesc": "多账号管理与配额监控工具",
-      "summary": "通用 AI IDE 账号管��工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。",
+      "summary": "通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多���号切换、配额监控、自动唤醒与多开实例管理。",
       "titleZh": "AI/CLI cockpit-tools",
-      "summaryZh": "通用 AI IDE 账号管��工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。",
+      "summaryZh": "通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多���号切换、配额监控、自动唤醒与多开实例管理。",
       "beginnerScore": 60,
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
@@ -486,7 +486,7 @@
       "url": "https://github.com/google/artemis",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 19010,
+      "stars": 19043,
       "language": "Python",
       "tags": [
         "Python",
@@ -495,7 +495,7 @@
         "google",
         "test-automation"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -514,12 +514,12 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 17942,
+      "stars": 18032,
       "language": "TypeScript",
       "tags": [
         "TypeScript"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -538,7 +538,7 @@
       "url": "https://github.com/YishenTu/claudian",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 16264,
+      "stars": 16273,
       "language": "TypeScript",
       "tags": [
         "TypeScript",
@@ -547,7 +547,7 @@
         "codex",
         "deepseek-harness"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -566,7 +566,7 @@
       "url": "https://github.com/NoeFabris/opencode-antigravity-auth",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 11160,
+      "stars": 11162,
       "language": "TypeScript",
       "tags": [
         "TypeScript",
@@ -575,7 +575,7 @@
         "google",
         "opencode"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -594,7 +594,7 @@
       "url": "https://github.com/zenstory-ai/oh-story-claudecode",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 9373,
+      "stars": 9401,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -603,7 +603,7 @@
         "ai-novel-writing",
         "ai-writing"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -621,7 +621,7 @@
       "url": "https://github.com/justlovemaki/AIClient2API",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 9052,
+      "stars": 9053,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -630,7 +630,7 @@
         "claude",
         "codex"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "proxy-api",
       "categoryLabel": "🔌 API 代理/转换",
@@ -649,7 +649,7 @@
       "url": "https://github.com/htdt/godogen",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 7672,
+      "stars": 7681,
       "language": "Python",
       "tags": [
         "Python",
@@ -658,7 +658,7 @@
         "babylonjs",
         "bevy"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -677,7 +677,7 @@
       "url": "https://github.com/Louis-CFM/coucou",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 7668,
+      "stars": 7675,
       "language": "Swift",
       "tags": [
         "Swift",
@@ -686,7 +686,7 @@
         "antigravity",
         "claude"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -705,7 +705,7 @@
       "url": "https://github.com/tech-leads-club/agent-skills",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 7273,
+      "stars": 7274,
       "language": "TypeScript",
       "tags": [
         "TypeScript",
@@ -733,7 +733,7 @@
       "url": "https://github.com/backnotprop/pstack",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 7059,
+      "stars": 7230,
       "language": "TypeScript",
       "tags": [
         "TypeScript",
@@ -742,7 +742,7 @@
         "ai-agents",
         "antigravity"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -761,7 +761,7 @@
       "url": "https://github.com/yuaotian/antigravity-proxy",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 6895,
+      "stars": 6913,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -770,7 +770,7 @@
         "force-proxy-network-hook",
         "http-proxy"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "security",
       "categoryLabel": "🔒 安全/研究",
@@ -789,7 +789,7 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 6766,
+      "stars": 6786,
       "language": "Python",
       "tags": [
         "Python",
@@ -798,7 +798,7 @@
         "claude-code",
         "codex"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -817,7 +817,7 @@
       "url": "https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 6579,
+      "stars": 6746,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -826,7 +826,7 @@
         "chinese",
         "chinese-localization"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -845,7 +845,7 @@
       "url": "https://github.com/INK-Q/agy-fast",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 5538,
+      "stars": 5608,
       "language": "TypeScript",
       "tags": [
         "TypeScript",
@@ -854,7 +854,7 @@
         "antigravity",
         "antigravity-cli"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -873,7 +873,7 @@
       "url": "https://github.com/michael-denyer/pstack-claude",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 5538,
+      "stars": 5570,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -882,7 +882,7 @@
         "agentic-ai",
         "anthropic"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -901,7 +901,7 @@
       "url": "https://github.com/mcncarl/yichen-skills",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 5524,
+      "stars": 5529,
       "language": "Python",
       "tags": [
         "Python",
@@ -910,7 +910,7 @@
         "antigravity",
         "automation"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -929,7 +929,7 @@
       "url": "https://github.com/sandbox-quantum/switch",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 5330,
+      "stars": 5346,
       "language": "Python",
       "tags": [
         "Python",
@@ -938,7 +938,7 @@
         "anthropic",
         "chatops"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -985,7 +985,7 @@
       "url": "https://github.com/spacering-net/codeg",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 4981,
+      "stars": 4996,
       "language": "Rust",
       "tags": [
         "Rust",
@@ -994,7 +994,7 @@
         "agent",
         "agy"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -1018,7 +1018,7 @@
       "tags": [
         "TypeScript"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hot": true,
       "categoryId": "account-manager",
       "categoryLabel": "👤 账号/配额管理",
@@ -1037,7 +1037,7 @@
       "url": "https://github.com/google-antigravity/antigravity-sdk-python",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 4557,
+      "stars": 4581,
       "language": "Python",
       "tags": [
         "Python",
@@ -1046,7 +1046,7 @@
         "gemini",
         "gemini-api"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "proxy-api",
       "categoryLabel": "🔌 API 代理/转换",
@@ -1093,7 +1093,7 @@
       "url": "https://github.com/samber/cc-skills-golang",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 4135,
+      "stars": 4140,
       "language": "Go",
       "tags": [
         "Go",
@@ -1102,7 +1102,7 @@
         "ai",
         "antigravity"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -1116,40 +1116,12 @@
       "beginnerReason": "技能包可直接提升使用效率，社区认可度高"
     },
     {
-      "name": "Nanako0129/sepia",
-      "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
-      "url": "https://github.com/Nanako0129/sepia",
-      "source": "GitHub",
-      "sourceIcon": "📦",
-      "stars": 4089,
-      "language": "Python",
-      "tags": [
-        "Python",
-        "agent-skills",
-        "ai-writing",
-        "antigravity",
-        "claude-code"
-      ],
-      "date": "2026-12-13",
-      "hot": true,
-      "categoryId": "skills",
-      "categoryLabel": "🧠 Skills/技能包",
-      "categoryDesc": "Agent 技能包与最佳实践集合",
-      "summary": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigr…",
-      "titleZh": "Claude/AI sepia",
-      "summaryZh": "适用于任何与 Agent Skills 兼容的代理的 De-AI 编写技能（通过 Skills CLI 达到 77+），并带有用于 Claude Code、Codex、Grok Build 和 Antigr 的本机插件...",
-      "beginnerScore": 80,
-      "beginnerLevel": "强烈推荐",
-      "beginnerEmoji": "⭐⭐⭐",
-      "beginnerReason": "技能包可直接提升使用效率，社区认可度高"
-    },
-    {
       "name": "BytePioneer-AI/codex-host",
       "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
       "url": "https://github.com/BytePioneer-AI/codex-host",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 4067,
+      "stars": 4098,
       "language": "TypeScript",
       "tags": [
         "TypeScript",
@@ -1158,7 +1130,7 @@
         "antigravity",
         "claude-code"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -1172,12 +1144,40 @@
       "beginnerReason": "可作为项目参考，社区认可度高"
     },
     {
+      "name": "Nanako0129/sepia",
+      "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
+      "url": "https://github.com/Nanako0129/sepia",
+      "source": "GitHub",
+      "sourceIcon": "📦",
+      "stars": 4097,
+      "language": "Python",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-writing",
+        "antigravity",
+        "claude-code"
+      ],
+      "date": "2026-12-14",
+      "hot": true,
+      "categoryId": "skills",
+      "categoryLabel": "🧠 Skills/技能包",
+      "categoryDesc": "Agent 技能包与最佳实践集合",
+      "summary": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigr…",
+      "titleZh": "Claude/AI sepia",
+      "summaryZh": "适用于任何与 Agent Skills 兼容的代理的 De-AI 编写技能（通过 Skills CLI 达到 77+），并带有用于 Claude Code、Codex、Grok Build 和 Antigr 的本机插件...",
+      "beginnerScore": 80,
+      "beginnerLevel": "强烈推荐",
+      "beginnerEmoji": "⭐⭐⭐",
+      "beginnerReason": "技能包可直接提升使用效率，社区认可度高"
+    },
+    {
       "name": "anymorph-ai/morph-code",
       "description": "Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git worktrees, PTY terminal, and Antigravity (agy) / Claude Code / Codex / OpenAI-compatible support.",
       "url": "https://github.com/anymorph-ai/morph-code",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 4061,
+      "stars": 4062,
       "language": "Swift",
       "tags": [
         "Swift",
@@ -1186,7 +1186,7 @@
         "claude",
         "claude-code"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "discussion",
       "categoryLabel": "💡 讨论/新闻",
@@ -1205,7 +1205,7 @@
       "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 3965,
+      "stars": 3967,
       "language": "Shell",
       "tags": [
         "Shell",
@@ -1214,7 +1214,7 @@
         "ai-agents",
         "antigravity"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -1233,7 +1233,7 @@
       "url": "https://github.com/gemini-cli-extensions/conductor",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 3879,
+      "stars": 3883,
       "language": "Python",
       "tags": [
         "Python",
@@ -1242,7 +1242,7 @@
         "antigravity-cli-plugins",
         "gemini"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -1261,7 +1261,7 @@
       "url": "https://github.com/gotalab/cc-sdd",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 3803,
+      "stars": 3804,
       "language": "TypeScript",
       "tags": [
         "TypeScript",
@@ -1270,7 +1270,7 @@
         "codex",
         "cursor"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -1289,7 +1289,7 @@
       "url": "https://github.com/nanaism/yomiyasu",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 3738,
+      "stars": 3757,
       "language": "Python",
       "tags": [
         "Python",
@@ -1298,7 +1298,7 @@
         "antigravity",
         "claude-code"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -1317,10 +1317,10 @@
       "url": "https://github.com/google-antigravity/antigravity-cli",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 3668,
+      "stars": 3693,
       "language": null,
       "tags": [],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -1339,7 +1339,7 @@
       "url": "https://github.com/happier-dev/happier",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 2743,
+      "stars": 2761,
       "language": "TypeScript",
       "tags": [
         "TypeScript",
@@ -1348,7 +1348,7 @@
         "agent-orchestration",
         "ai-agents"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -1367,7 +1367,7 @@
       "url": "https://github.com/Draculabo/AntigravityManager",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 2695,
+      "stars": 2691,
       "language": "TypeScript",
       "tags": [
         "TypeScript",
@@ -1376,7 +1376,7 @@
         "antigravity-ai",
         "antigravity-ide"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -1390,17 +1390,45 @@
       "beginnerReason": "可作为项目参考，社区认可度高"
     },
     {
+      "name": "Illyism/seo-skills",
+      "description": "32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & backlinks.",
+      "url": "https://github.com/Illyism/seo-skills",
+      "source": "GitHub",
+      "sourceIcon": "📦",
+      "stars": 2510,
+      "language": null,
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-seo",
+        "antigravity",
+        "claude"
+      ],
+      "date": "2026-12-14",
+      "hot": true,
+      "categoryId": "skills",
+      "categoryLabel": "🧠 Skills/技能包",
+      "categoryDesc": "Agent 技能包与最佳实践集合",
+      "summary": "32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & back…",
+      "titleZh": "Claude/AI seo-skills",
+      "summaryZh": "Claude Code、Cursor、Codex 和 Antigravity 的 32 种免费 AI SEO 技能：技术和页面 SEO、Google Search Console、GEO/AEO、Ahrefs、DataForSEO 及其他...",
+      "beginnerScore": 80,
+      "beginnerLevel": "强烈推荐",
+      "beginnerEmoji": "⭐⭐⭐",
+      "beginnerReason": "技能包可直接提升使用效率，社区认可度高"
+    },
+    {
       "name": "confeden/Antigravity",
       "description": "Antigravity в России без VPN и смены региона аккаунта Google",
       "url": "https://github.com/confeden/Antigravity",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 2298,
+      "stars": 2320,
       "language": "Rust",
       "tags": [
         "Rust"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -1419,14 +1447,14 @@
       "url": "https://github.com/rmyndharis/antigravity-skills",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 2296,
+      "stars": 2305,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
         "antigravity",
         "antigravity-skills"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -1445,12 +1473,12 @@
       "url": "https://github.com/wusimpl/AntigravityQuotaWatcher",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 2273,
+      "stars": 2272,
       "language": "TypeScript",
       "tags": [
         "TypeScript"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "account-manager",
       "categoryLabel": "👤 账号/配额管理",
@@ -1469,7 +1497,7 @@
       "url": "https://github.com/yuexps/Antigravity-Hans",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 1493,
+      "stars": 1524,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -1477,7 +1505,7 @@
         "antigravity-ide",
         "antigravity-tools"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -1496,7 +1524,7 @@
       "url": "https://github.com/yuhuan-dev/antigravity-usage-monitor",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 1212,
+      "stars": 1227,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -1505,7 +1533,7 @@
         "antigravity-extension",
         "antigravity-i18n"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "account-manager",
       "categoryLabel": "👤 账号/配额管理",
@@ -1520,11 +1548,11 @@
     },
     {
       "name": "loysger/Antigravity",
-      "description": "Google Antigravity в России: запуск БЕЗ VPN на Windows, macOS и Linux. Обход ошибки 400 и блокировки аккаунта. Доступ к Claude 4.6 и Gemini 3.8 Flash High.",
+      "description": "Google Antigravity в России: запуск БЕЗ VPN на Windows, macOS и Linux. Обход ошибки 400 и блокировки аккаунта. Дост��п к Claude 4.6 и Gemini 3.8 Flash High.",
       "url": "https://github.com/loysger/Antigravity",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 1208,
+      "stars": 1221,
       "language": "Rust",
       "tags": [
         "Rust",
@@ -1533,7 +1561,7 @@
         "antigravity-russia",
         "claude-sonnet"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -1552,7 +1580,7 @@
       "url": "https://github.com/slkiser/opencode-quota",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 1205,
+      "stars": 1207,
       "language": "TypeScript",
       "tags": [
         "TypeScript",
@@ -1561,14 +1589,14 @@
         "opencode-plugins",
         "quota"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
       "categoryDesc": "辅助开发的工具与插件",
       "summary": "OpenCode quota & tokens usage with zero context window pollution.",
       "titleZh": "AI opencode-quota",
-      "summaryZh": "OpenCode 配额和令牌使用，上下文窗口污染为零。",
+      "summaryZh": "OpenCode quota & tokens usage with zero context window pollution.",
       "beginnerScore": 70,
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
@@ -1604,7 +1632,7 @@
       "url": "https://github.com/GarethManning/education-agent-skills",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 1143,
+      "stars": 1147,
       "language": "Python",
       "tags": [
         "Python",
@@ -1613,7 +1641,7 @@
         "ai-education",
         "ai-literacy"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -1650,11 +1678,11 @@
     },
     {
       "name": "nkjDSLcvanv/antigravity-codex-theme",
-      "description": "Google Antigravity 桌面端增强插件：Codex 昼夜主题、自定义本机字体、5h/7d 模型额度、用量与分析（本机/SSH）、侧栏活动视图、中文界面与右键菜单汉化、实时会话状态与统计（支持分屏/SSH）、嵌入式设置页��一键热更新、可选 Tab 输入预测。不修改安装包，支持按需安装。",
+      "description": "Google Antigravity 桌面端增强插件：Codex 昼夜主题、自定义本机字体、5h/7d 模型额度、用量与分析（本机/SSH）、侧栏活动视图、中文界面与右键菜单汉化、实时会话状态与统计（支持分屏/SSH）、嵌入式设置页与一键热更新、可选 Tab 输入预测。不修改安装包，支持按需安装。",
       "url": "https://github.com/nkjDSLcvanv/antigravity-codex-theme",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 988,
+      "stars": 1007,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -1663,17 +1691,17 @@
         "codex-theme",
         "localization"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
       "categoryDesc": "使用 Antigravity 构建的实际应用",
-      "summary": "Google Antigravity 桌面端增强插件：Codex 昼夜主题、自定义本机字体、5h/7d 模型额度、用量与分析（本机/SSH）、侧栏活动视图、中文界面与右键菜单汉化、实时会话状态与统计（支持分屏/SSH）、嵌入式设置页��一键热更新、可选 Tab 输入预测。不修改安装包，支持按需安装。",
+      "summary": "Google Antigravity 桌面端增强插件：Codex 昼夜主题、自定义本机字体、5h/7d 模型额度、用量与分析（本机/SSH）、侧栏活动视图、中文界面与右键菜单汉化、实时会话状态与统计（支持分屏/SSH）、嵌入式设置页与一键热更新、可选 Tab 输入预测。不修改安装包，支持按需安装。",
       "titleZh": "antigravity-codex-theme",
-      "beginnerScore": 60,
+      "beginnerScore": 65,
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
-      "beginnerReason": "可作为项目参考"
+      "beginnerReason": "可作为项目参考，社区认可度高"
     },
     {
       "name": "n2ns/antigravity-panel",
@@ -1709,7 +1737,7 @@
       "url": "https://github.com/keli-wen/agy-staff",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 969,
+      "stars": 970,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -1718,7 +1746,7 @@
         "antigravity",
         "antigravity-cli"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -1733,11 +1761,11 @@
     },
     {
       "name": "chipfighter/context-attachment-manager",
-      "description": "Keep long, image-heavy chats fast in Codex, Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent and more. CAM replaces earlier images with short IDs and fetches originals on demand, even after compaction. Local, cache-friendly, MIT.",
+      "description": "Keep long chats fast in Codex, Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent and more. CAM replaces earlier images with short IDs and fetches originals on demand, even after compaction. In Antigravity it also skips repeated MP4 and MP3 uploads. Local, cache-friendly, MIT.",
       "url": "https://github.com/chipfighter/context-attachment-manager",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 850,
+      "stars": 851,
       "language": "TypeScript",
       "tags": [
         "TypeScript",
@@ -1746,14 +1774,14 @@
         "claude-code",
         "claude-code-plugin"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
       "categoryDesc": "辅助开发的工具与插件",
-      "summary": "Keep long, image-heavy chats fast in Codex, Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent and more.",
+      "summary": "Keep long chats fast in Codex, Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent and more.",
       "titleZh": "Claude/CLI 管理开发工具",
-      "summaryZh": "在 Codex、Claude Code、Google Antigravity 应用、WorkBuddy、Gemini CLI、DeepSeek Harness、Hermes Agent 等中快速进行长时间、图像较多的聊天。",
+      "summaryZh": "在 Codex、Claude Code、Google Antigravity 应用、WorkBuddy、Gemini CLI、DeepSeek Harness、Hermes Agent 等中保持快速长时间聊天。",
       "beginnerScore": 65,
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
@@ -1765,7 +1793,7 @@
       "url": "https://github.com/Ar9av/PaperOrchestra",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 836,
+      "stars": 838,
       "language": "Python",
       "tags": [
         "Python",
@@ -1774,7 +1802,7 @@
         "anthropic",
         "antigravity"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -1793,7 +1821,7 @@
       "url": "https://github.com/antigem/antigem",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 809,
+      "stars": 830,
       "language": "Kotlin",
       "tags": [
         "Kotlin",
@@ -1802,7 +1830,7 @@
         "antigem",
         "antigem-mini-apps"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -1865,7 +1893,7 @@
       "url": "https://github.com/MIMICTE/Antigravity-zh-CN",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 743,
+      "stars": 742,
       "language": "Python",
       "tags": [
         "Python",
@@ -1893,7 +1921,7 @@
       "url": "https://github.com/dalroot/antigravity-cleaner",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 722,
+      "stars": 737,
       "language": "Go",
       "tags": [
         "Go",
@@ -1902,7 +1930,7 @@
         "antigravity-bypass",
         "antigravity-cleaner"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -1921,7 +1949,7 @@
       "url": "https://github.com/QNIX-Dev/eligibility-antigravity-patcher",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 711,
+      "stars": 723,
       "language": "Python",
       "tags": [
         "Python",
@@ -1930,7 +1958,7 @@
         "antigravity",
         "cli"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "account-manager",
       "categoryLabel": "👤 账号/配额管理",
@@ -1980,7 +2008,7 @@
         "chinese-localization",
         "cross-platform"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -1998,12 +2026,12 @@
       "url": "https://github.com/rominirani/antigravity-skills",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 635,
+      "stars": 636,
       "language": "Python",
       "tags": [
         "Python"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hot": true,
       "categoryId": "skills",
       "categoryLabel": "🧠 Skills/技能包",
@@ -2022,7 +2050,7 @@
       "url": "https://github.com/vezlin1/antigravity-bypass-russia",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 587,
+      "stars": 611,
       "language": "Rust",
       "tags": [
         "Rust",
@@ -2031,7 +2059,7 @@
         "antigravity-ai",
         "antigravity-ide"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -2050,7 +2078,7 @@
       "url": "https://github.com/yuting0624/antigravity-for-claude-code",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 586,
+      "stars": 589,
       "language": "Shell",
       "tags": [
         "Shell",
@@ -2059,7 +2087,7 @@
         "claude-code",
         "claude-code-plugin"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -2071,34 +2099,6 @@
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
       "beginnerReason": "工具可提升开发体验"
-    },
-    {
-      "name": "ishandutta2007/Velocity",
-      "description": "🚀🪐🌕🌑☄️🛸 Opensource equivalent of Google's Antigravity/Claude Code/Cursor",
-      "url": "https://github.com/ishandutta2007/Velocity",
-      "source": "GitHub",
-      "sourceIcon": "📦",
-      "stars": 572,
-      "language": "TypeScript",
-      "tags": [
-        "TypeScript",
-        "ai-agent",
-        "ai-editor",
-        "anti-gravity",
-        "antigravity"
-      ],
-      "date": "2026-12-06",
-      "hot": true,
-      "categoryId": "app",
-      "categoryLabel": "📱 应用项目",
-      "categoryDesc": "使用 Antigravity 构建的实际应用",
-      "summary": "🪐️ Opensource equivalent of Google's Antigravity/Claude Code/Cursor",
-      "titleZh": "Claude/UI Velocity",
-      "summaryZh": "🪐️ 相当于 Google Antigravity/Claude Code/Cursor 的开源",
-      "beginnerScore": 60,
-      "beginnerLevel": "值得一看",
-      "beginnerEmoji": "⭐⭐",
-      "beginnerReason": "可作为项目参考"
     },
     {
       "name": "Google Antigravity just deleted the contents of whole drive",
@@ -2128,12 +2128,12 @@
       "url": "https://github.com/hanlulong/stata-mcp",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 538,
+      "stars": 539,
       "language": "Python",
       "tags": [
         "Python"
       ],
-      "date": "2026-12-07",
+      "date": "2026-12-13",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -2152,7 +2152,7 @@
       "url": "https://github.com/lbjlaq/Antigravity-Tools-LS",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 456,
+      "stars": 455,
       "language": "Rust",
       "tags": [
         "Rust",
@@ -2160,7 +2160,7 @@
         "antigravity-tools",
         "antigravity2api"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hot": true,
       "categoryId": "proxy-api",
       "categoryLabel": "🔌 API 代理/转换",
@@ -2179,7 +2179,7 @@
       "url": "https://github.com/mmnaderi/antigravity-rtl",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 450,
+      "stars": 451,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -2188,7 +2188,7 @@
         "arabic",
         "electron"
       ],
-      "date": "2026-12-11",
+      "date": "2026-12-13",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
@@ -2281,7 +2281,7 @@
       "url": "https://github.com/yiheng8023/antigravity-chinese",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 352,
+      "stars": 353,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -2290,7 +2290,7 @@
         "antigravity-ide",
         "chinese"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -2298,6 +2298,33 @@
       "summary": "Google Antigravity 全生态中文本地化套件 | Universal Chinese localization suite for Google Antigravity ecosystem (Desktop 2.0, IDE & Extensions, CLI, Plugins).",
       "titleZh": "CLI/UI antigravity-chinese",
       "summaryZh": "Google Antigravity 全生态中文本地化套件 | Universal Chinese localization suite for Google Antigravity ecosystem (Desktop 2.0, IDE & Extensions, CLI, Plugins).",
+      "beginnerScore": 65,
+      "beginnerLevel": "值得一看",
+      "beginnerEmoji": "⭐⭐",
+      "beginnerReason": "工具可提升开发体验"
+    },
+    {
+      "name": "JeffYu55/antigravity-armor",
+      "description": "Antigravity 破甲工程：二进制提示词补丁 / 规则技能 / 生命周期钩子 / IDE 等长补丁 / 模型后端改道",
+      "url": "https://github.com/JeffYu55/antigravity-armor",
+      "source": "GitHub",
+      "sourceIcon": "📦",
+      "stars": 339,
+      "language": "JavaScript",
+      "tags": [
+        "JavaScript",
+        "antigravity",
+        "devtools",
+        "hooks",
+        "prompt-engineering"
+      ],
+      "date": "2026-12-14",
+      "hot": true,
+      "categoryId": "devtool",
+      "categoryLabel": "🛠️ 开发工具",
+      "categoryDesc": "辅助开发的工具与插件",
+      "summary": "Antigravity 破甲工程：二进制提示词补丁 / 规则技能 / 生命周期钩子 / IDE 等长补丁 / 模型后端改道",
+      "titleZh": "antigravity-armor",
       "beginnerScore": 65,
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
@@ -2318,39 +2345,12 @@
       "categoryLabel": "👤 账号/配额管理",
       "categoryDesc": "多账号管理与配额监控工具",
       "summary": "Google Antigravity TOS: 3rd party usage can get Google account suspended",
-      "titleZh": "Google Antigravity TOS：第三方使用可能会导致 Google 帐户被暂停",
-      "summaryZh": "Google Antigravity TOS：第三方使用可能会导致 Google 帐户被暂停",
+      "titleZh": "Google Antigravity TOS：第三方使用可能导致 Google 帐户被暂停",
+      "summaryZh": "Google Antigravity TOS：第三方使用可能导致 Google 帐户被暂停",
       "beginnerScore": 50,
       "beginnerLevel": "可以了解",
       "beginnerEmoji": "⭐",
       "beginnerReason": "账号管理是进阶需求"
-    },
-    {
-      "name": "JeffYu55/antigravity-armor",
-      "description": "Antigravity 破甲工程：二进制提示词补丁 / 规则技能 / 生命周期钩子 / IDE 等长补丁 / 模型后端改道",
-      "url": "https://github.com/JeffYu55/antigravity-armor",
-      "source": "GitHub",
-      "sourceIcon": "📦",
-      "stars": 334,
-      "language": "JavaScript",
-      "tags": [
-        "JavaScript",
-        "antigravity",
-        "devtools",
-        "hooks",
-        "prompt-engineering"
-      ],
-      "date": "2026-12-12",
-      "hot": true,
-      "categoryId": "devtool",
-      "categoryLabel": "🛠️ 开发工具",
-      "categoryDesc": "辅助开发的工具与插件",
-      "summary": "Antigravity 破甲工程：二进制提示词补丁 / 规则技能 / 生命周期钩子 / IDE 等长补丁 / 模型后端改道",
-      "titleZh": "antigravity-armor",
-      "beginnerScore": 65,
-      "beginnerLevel": "值得一看",
-      "beginnerEmoji": "⭐⭐",
-      "beginnerReason": "工具可提升开发体验"
     },
     {
       "name": "QingniaoDawn/Antigravity-YiJianHanHua",
@@ -2459,7 +2459,7 @@
       "url": "https://github.com/cafeTechne/antigravity-link-extension",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 229,
+      "stars": 230,
       "language": "HTML",
       "tags": [
         "HTML",
@@ -2468,7 +2468,7 @@
         "chrome-devtools-protocol",
         "claude"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hot": true,
       "categoryId": "devtool",
       "categoryLabel": "🛠️ 开发工具",
@@ -2507,11 +2507,11 @@
     },
     {
       "name": "CHANPAJN/antigravity-langpack",
-      "description": "Install once, survives every app update — zero-asar-patch native UI localization pack (15 offline locales x 3,003 terms) for Google Antigravity, Antigravity IDE & VS Code on macOS, Windows & Linux.",
+      "description": "Install once, survives every update. Multi-language UI pack for Google Antigravity, Antigravity IDE & VS Code: 15 offline locales (3,331 terms), zero app.asar edits (macOS / Windows / Linux).",
       "url": "https://github.com/CHANPAJN/antigravity-langpack",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 224,
+      "stars": 227,
       "language": "JavaScript",
       "tags": [
         "JavaScript",
@@ -2520,18 +2520,46 @@
         "antigravity-insiders",
         "french"
       ],
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "app",
       "categoryLabel": "📱 应用项目",
       "categoryDesc": "使用 Antigravity 构建的实际应用",
-      "summary": "Install once, survives every app update — zero-asar-patch native UI localization pack (15 offline locales x 3,003 terms) for Google Antigravity, Antig…",
+      "summary": "Install once, survives every update.",
       "titleZh": "UI/UX antigravity-langpack",
-      "summaryZh": "安装一次，每次应用程序更新后都有效 - 适用于 Google Antigravity、Antig 的零 asar 补丁本机 UI 本地化包（15 个离线语言环境 x 3,003 个术语）",
+      "summaryZh": "安装一次，每次更新都有效。",
       "beginnerScore": 60,
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
       "beginnerReason": "可作为项目参考"
+    },
+    {
+      "name": "Yhoanes/antigravity-android",
+      "description": "Antigravity for Android (by Yhoanes) — Standalone Google Antigravity IDE & Native ARM64 Reverse-Engineering APK (Bionic/Rust agy-box, Ghidra 12.1.4, Live Voice & Smart Marketplace)",
+      "url": "https://github.com/Yhoanes/antigravity-android",
+      "source": "GitHub",
+      "sourceIcon": "📦",
+      "stars": 220,
+      "language": "JavaScript",
+      "tags": [
+        "JavaScript",
+        "aarch64",
+        "agentic-ai",
+        "agy",
+        "android"
+      ],
+      "date": "2026-12-14",
+      "hot": true,
+      "categoryId": "app",
+      "categoryLabel": "📱 应用项目",
+      "categoryDesc": "使用 Antigravity 构建的实际应用",
+      "summary": "Antigravity for Android (by Yhoanes) — Standalone Google Antigravity IDE & Native ARM64 Reverse-Engineering APK (Bionic/Rust agy-box, Ghidra 12.1.4, L…",
+      "titleZh": "Rust antigravity-android",
+      "summaryZh": "Antigravity 适用于 Android（由 Yhoanes） — 独立 Google Antigravity IDE 和本机 ARM64 逆向工程 APK（Bionic/Rust agy-box、Ghidra 12.1.4、L…",
+      "beginnerScore": 52,
+      "beginnerLevel": "可以了解",
+      "beginnerEmoji": "⭐",
+      "beginnerReason": "可作为项目参考，内容偏进阶"
     },
     {
       "name": "Advancing science and engineering with Antigravity's /teamwork",
@@ -2554,34 +2582,6 @@
       "beginnerLevel": "可以了解",
       "beginnerEmoji": "⭐",
       "beginnerReason": "社区讨论可了解趋势"
-    },
-    {
-      "name": "Yhoanes/antigravity-android",
-      "description": "Antigravity for Android (by Yhoanes) — Standalone Google Antigravity IDE & Native ARM64 Reverse-Engineering APK (Bionic/Rust agy-box, Ghidra 12.1.4, Live Voice & Smart Marketplace)",
-      "url": "https://github.com/Yhoanes/antigravity-android",
-      "source": "GitHub",
-      "sourceIcon": "📦",
-      "stars": 214,
-      "language": "JavaScript",
-      "tags": [
-        "JavaScript",
-        "aarch64",
-        "agentic-ai",
-        "agy",
-        "android"
-      ],
-      "date": "2026-12-13",
-      "hot": true,
-      "categoryId": "app",
-      "categoryLabel": "📱 应用项目",
-      "categoryDesc": "使用 Antigravity 构建的实际应用",
-      "summary": "Antigravity for Android (by Yhoanes) — Standalone Google Antigravity IDE & Native ARM64 Reverse-Engineering APK (Bionic/Rust agy-box, Ghidra 12.1.4, L…",
-      "titleZh": "Rust antigravity-android",
-      "summaryZh": "Antigravity 适用于 Android（由 Yhoanes） — 独立 Google Antigravity IDE 和本机 ARM64 逆向工程 APK（Bionic/Rust agy-box、Ghidra 12.1.4、L…",
-      "beginnerScore": 52,
-      "beginnerLevel": "可以了解",
-      "beginnerEmoji": "⭐",
-      "beginnerReason": "可作为项目参考，内容偏进阶"
     },
     {
       "name": "AvenalJ/AntigravityMobile",
@@ -2701,7 +2701,7 @@
       "url": "https://github.com/OpsinTech/AntigravityProxyLauncher",
       "source": "GitHub",
       "sourceIcon": "📦",
-      "stars": 142,
+      "stars": 144,
       "language": "C++",
       "tags": [
         "C++",
@@ -2710,7 +2710,7 @@
         "codex",
         "gemini"
       ],
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "hot": true,
       "categoryId": "discussion",
       "categoryLabel": "💡 讨论/新闻",
@@ -3335,7 +3335,7 @@
           "author": "rvz",
           "text": "&gt; Was it cost effective when compared to hiring a developer? Yes. Was it value for money? NO.Is your product making any money?If so can it scale past the free trial period (Over 10K users a month) ",
           "points": 0,
-          "textZh": "> 与雇用开发人员相比，它是否具有成本效益？是的。物有所值吗？否。你的产品赚钱吗？如果赚钱的话，它可以超过免费试用期吗（每月超过 10K 用户）"
+          "textZh": "> 与雇用开发人员相比，它是否具有成本效益？是的。物有所值吗？否。您的产品赚钱吗？如果赚钱，它可以超越免费试用期吗（每月超过 10K 用户）"
         }
       ],
       "beginnerScore": 50,
@@ -3385,7 +3385,7 @@
       "categoryLabel": "📖 教程/文章",
       "categoryDesc": "教程、指南与技术文章",
       "summary": "How my workflow evolved from solo prompting in AI Studio to managing a multi-model AI team, running...",
-      "titleZh": "我学到了什么 使用 Antigravity 管理整个项目",
+      "titleZh": "我学到了什么使用 Antigravity 管理整个项目",
       "summaryZh": "我的工作流程如何从 AI Studio 中的单独提示演变为管理多模型 AI 团队、运行……",
       "beginnerScore": 83,
       "beginnerLevel": "强烈推荐",
@@ -3447,33 +3447,6 @@
       "beginnerReason": "教程对入门帮助最大"
     },
     {
-      "name": "🤖 AI Can Write My Code. But Apparently, I Still Need to Know How to Press Enter.",
-      "description": "AI coding tools are getting crazy good.  They can read your project, understand multiple files, write...",
-      "url": "https://dev.to/kiranbasnal/ai-can-write-my-code-but-apparently-i-still-need-to-know-how-to-press-enter-3c28",
-      "source": "Dev.to",
-      "sourceIcon": "📝",
-      "stars": 8,
-      "tags": [
-        "ai",
-        "antigravity",
-        "programming",
-        "developers"
-      ],
-      "date": "2026-10-05",
-      "hot": false,
-      "author": "kiran",
-      "categoryId": "tutorial",
-      "categoryLabel": "📖 教程/文章",
-      "categoryDesc": "教程、指南与技术文章",
-      "summary": "AI coding tools are getting crazy good.  They can read your project, understand multiple files, write...",
-      "titleZh": "🤖 AI 可以编写我的代码。但显然，我仍然需要知道如何按 Enter。",
-      "summaryZh": "人工智能编码工具变得越来越好。  他们可以读取您的项目、理解多个文件、编写...",
-      "beginnerScore": 75,
-      "beginnerLevel": "值得一看",
-      "beginnerEmoji": "⭐⭐",
-      "beginnerReason": "教程对入门帮助最大"
-    },
-    {
       "name": "From Gemini + Google ADK to AgentOps: Building a Docker-First, Privacy-Safe Healthcare AI Platform",
       "description": "So proud to show my Google and Open Source AI + Containers community, how I combined Gemini, Google...",
       "url": "https://dev.to/hjangid/from-gemini-google-adk-to-agentops-building-a-docker-first-privacy-safe-healthcare-ai-platform-264",
@@ -3521,7 +3494,7 @@
       "categoryDesc": "教程、指南与技术文章",
       "summary": "Listen to the 22-minute companion podcast (Google Drive)     Less than thirty-six hours before...",
       "titleZh": "7 层外部 AI 大脑内部：通过协调分块、AST 防护和冷 KV 切换克服 195:1 上下文税",
-      "summaryZh": "收听 22 分钟的配套播客 (Google Drive) 不到三十六小时前...",
+      "summaryZh": "收听 22 分钟的配套播客 (Google Drive) 不到三十六小时...",
       "beginnerScore": 75,
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
@@ -3793,7 +3766,7 @@
       "categoryLabel": "📖 教程/文章",
       "categoryDesc": "教程、指南与技术文章",
       "summary": "In the earlier parts of this series, I focused on what the system produced.  I started with grounded...",
-      "titleZh": "从查询扇出到跟踪：使用 OpenTelemetry 观察 AI 搜索旅程",
+      "titleZh": "From Query Fan-Out to Trace: Observing AI Search Journeys with OpenTelemetry",
       "summaryZh": "在本系列的前几部分中，我重点介绍了系统生成的内容。  我从接地开始...",
       "beginnerScore": 75,
       "beginnerLevel": "值得一看",
@@ -3975,7 +3948,7 @@
       "categoryDesc": "教程、指南与技术文章",
       "summary": "In Part 5, I added OpenTelemetry tracing to the AI Search Journey Lab.  That changed the way I could...",
       "titleZh": "使用 Grafana、Tempo 和 Prometheus 为 Gemini 代理构建 AgentOps",
-      "summaryZh": "在第 5 部分中，我将 OpenTelemetry 跟踪添加到 AI Search Journey Lab。  这改变了我可以...",
+      "summaryZh": "在第 5 部分中，我将 OpenTelemetry 跟踪添加到 AI Search Journey Lab。  That changed the way I could...",
       "beginnerScore": 75,
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
@@ -4007,6 +3980,28 @@
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
       "beginnerReason": "教程对入门帮助最大"
+    },
+    {
+      "name": "Show HN: Show HN: Img2CLI – Simple way to Paste clipboard images into your CLI",
+      "description": "Show HN: Show HN: Img2CLI – Simple way to Paste clipboard images into your CLI",
+      "url": "https://github.com/Patens-dev/img2cli",
+      "source": "Hacker News",
+      "sourceIcon": "🔶",
+      "stars": 3,
+      "tags": [],
+      "date": "2026-12-12",
+      "hot": false,
+      "comments": 0,
+      "categoryId": "devtool",
+      "categoryLabel": "🛠️ 开发工具",
+      "categoryDesc": "辅助开发的工具与插件",
+      "summary": "Show HN: Show HN: Img2CLI – Simple way to Paste clipboard images into your CLI",
+      "titleZh": "Show HN: Show HN: Img2CLI – 将剪贴板图像粘贴到 CLI 的简单方法",
+      "summaryZh": "Show HN: Show HN: Img2CLI – 将剪贴板图像粘贴到 CLI 的简单方法",
+      "beginnerScore": 60,
+      "beginnerLevel": "值得一看",
+      "beginnerEmoji": "⭐⭐",
+      "beginnerReason": "工具可提升开发体验"
     },
     {
       "name": "Show HN: Dossier – An open platform for sharing agent artifacts",
@@ -4177,8 +4172,8 @@
       "categoryLabel": "💡 讨论/新闻",
       "categoryDesc": "社区讨论与新闻资讯",
       "summary": "Google unveils Gemini 3 AI model and AI-first IDE called Antigravity",
-      "titleZh": "Google 推出 Gemini 3 AI 模型和名为 Antigravity 的人工智能优先 IDE",
-      "summaryZh": "Google 推出 Gemini 3 AI 模型和名为 Antigravity 的人工智能优先 IDE",
+      "titleZh": "谷歌推出Gemini3人工智能模型和名为Antigravity的人工智能优先IDE",
+      "summaryZh": "谷歌推出Gemini3人工智能模型和名为Antigravity的人工智能优先IDE",
       "beginnerScore": 50,
       "beginnerLevel": "可以了解",
       "beginnerEmoji": "⭐",
@@ -4283,53 +4278,6 @@
       "beginnerReason": "账号管理是进阶需求，内容偏进阶"
     },
     {
-      "name": "Debugging Electron GPU Broker Crashes (exit_code=-2147483645) on Windows",
-      "description": "If you maintain or develop desktop tools built on Electron, you eventually hit an issue where the...",
-      "url": "https://dev.to/abolfazl-afkhami/debugging-electron-gpu-broker-crashes-exitcode-2147483645-on-windows-3ck3",
-      "source": "Dev.to",
-      "sourceIcon": "📝",
-      "stars": 2,
-      "tags": [
-        "electron",
-        "antigravity"
-      ],
-      "date": "2026-09-16",
-      "hot": false,
-      "author": "Abolfazl Afkhami",
-      "categoryId": "app",
-      "categoryLabel": "📱 应用项目",
-      "categoryDesc": "使用 Antigravity 构建的实际应用",
-      "summary": "If you maintain or develop desktop tools built on Electron, you eventually hit an issue where the...",
-      "titleZh": "在 Windows 上调试 Electron GPU Broker 崩溃 (exit_code=-2147483645)",
-      "summaryZh": "如果您维护或开发基于 Electron 的桌面工具，您最终会遇到一个问题：...",
-      "beginnerScore": 55,
-      "beginnerLevel": "可以了解",
-      "beginnerEmoji": "⭐",
-      "beginnerReason": "可作为项目参考"
-    },
-    {
-      "name": "Show HN: Show HN: Img2CLI – Simple way to Paste clipboard images into your CLI",
-      "description": "Show HN: Show HN: Img2CLI – Simple way to Paste clipboard images into your CLI",
-      "url": "https://github.com/Patens-dev/img2cli",
-      "source": "Hacker News",
-      "sourceIcon": "🔶",
-      "stars": 2,
-      "tags": [],
-      "date": "2026-12-12",
-      "hot": false,
-      "comments": 0,
-      "categoryId": "devtool",
-      "categoryLabel": "🛠️ 开发工具",
-      "categoryDesc": "辅助开发的工具与插件",
-      "summary": "Show HN: Show HN: Img2CLI – Simple way to Paste clipboard images into your CLI",
-      "titleZh": "Show HN: Show HN: Img2CLI – 将剪贴板图像粘贴到 CLI 的简单方法",
-      "summaryZh": "Show HN: Show HN: Img2CLI – 将剪贴板图像粘贴到 CLI 的简单方法",
-      "beginnerScore": 60,
-      "beginnerLevel": "值得一看",
-      "beginnerEmoji": "⭐⭐",
-      "beginnerReason": "工具可提升开发体验"
-    },
-    {
       "name": "Show HN: AntiGravity Unreal Studio– Headless UE5.9 and Blender Bpy Agent Harness",
       "description": "Show HN: AntiGravity Unreal Studio– Headless UE5.9 and Blender Bpy Agent Harness",
       "url": "https://github.com/AGI-CEO/AntiGravity-Game-Dev",
@@ -4361,7 +4309,7 @@
       "tags": [],
       "date": "2026-12-11",
       "hot": false,
-      "comments": 4,
+      "comments": 5,
       "categoryId": "discussion",
       "categoryLabel": "💡 讨论/新闻",
       "categoryDesc": "社区讨论与新闻资讯",
@@ -4799,7 +4747,7 @@
       "categoryLabel": "📖 教程/文章",
       "categoryDesc": "教程、指南与技术文章",
       "summary": "PromptWars Virtual, Challenge 6: Urban Air Quality Assistant  Try it:...",
-      "titleZh": "SaafSaans：家庭雾霾计划，其中每个数字都是计算出来的，而不是猜测的",
+      "titleZh": "SaafSaans：家庭雾霾计划，每个数字都是计算出来的，而不是猜测的",
       "summaryZh": "PromptWars Virtual，挑战 6：城市空气质量助手 尝试一下：...",
       "beginnerScore": 75,
       "beginnerLevel": "值得一看",
@@ -5418,8 +5366,8 @@
       "categoryLabel": "👤 账号/配额管理",
       "categoryDesc": "多账号管理与配额监控工具",
       "summary": "Levitation – Mobile agent manager for Google Antigravity (open source)",
-      "titleZh": "Levitation – Google 移动代理管理器Antigravity（开源）",
-      "summaryZh": "Levitation – Google 移动代理管理器Antigravity（开源）",
+      "titleZh": "Levitation – Google 的移动代理管理器Antigravity（开源）",
+      "summaryZh": "Levitation – Google 的移动代理管理器Antigravity（开源）",
       "beginnerScore": 45,
       "beginnerLevel": "可以了解",
       "beginnerEmoji": "⭐",
@@ -5765,7 +5713,7 @@
       "categoryLabel": "👤 账号/配额管理",
       "categoryDesc": "多账号管理与配额监控工具",
       "summary": "Subagents took 36.5% of the bill, a 93.9% KV cache saved $523, and how I wired agycraft-mcp across...",
-      "titleZh": "我在 24 小时内审计了 3.91 亿个代理代币——这就是 Mechanical /compact 烧毁我配额的原因",
+      "titleZh": "我在 24 小时内审核了 3.91 亿个代理代币——这就是 Mechanical /compact 烧毁我配额的原因",
       "summaryZh": "子代理承担了 36.5% 的费用，93.9% 的 KV 缓存节省了 523 美元，以及我如何将 agycraft-mcp 连接到...",
       "beginnerScore": 45,
       "beginnerLevel": "可以了解",
@@ -5955,7 +5903,7 @@
       "categoryDesc": "辅助开发的工具与插件",
       "summary": "Two agentic developer tools generate the vast majority of login and quota troubleshooting threads...",
       "titleZh": "修复OpenAICodexCLI 403/端口 1455 错误和 Google Antigravity卡住加载/429 问题 (2026)",
-      "summaryZh": "两个代理开发人员工具生成绝大多数登录和配额故障排除线程...",
+      "summaryZh": "两个代理开发人员工具生成绝大多数登录和配额故障排除线程......",
       "beginnerScore": 60,
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
@@ -6225,7 +6173,7 @@
       "categoryDesc": "教程、指南与技术文章",
       "summary": "Greeting   Wow, I can't believe I did't write anything over 6 months! Well, actually I can...",
       "titleZh": "我回来了！ （拥有更多人工智能能力！）",
-      "summaryZh": "问候哇，我不敢相信我已经 6 个月没有写任何东西了！嗯，其实我可以...",
+      "summaryZh": "问候哇，我不敢相信我已经 6 个月没有写任何东西了！ Well, actually I can...",
       "beginnerScore": 75,
       "beginnerLevel": "值得一看",
       "beginnerEmoji": "⭐⭐",
@@ -6521,7 +6469,7 @@
       "categoryLabel": "📖 教程/文章",
       "categoryDesc": "教程、指南与技术文章",
       "summary": "How Headron combines targeted context, deterministic verification, agent controls, and execution...",
-      "titleZh": "我们为人工智能编码代理构建了验证工具。以下是 17,397 份支票的披露内容。",
+      "titleZh": "We Built a Verification Harness for AI Coding Agents.以下是 17,397 份支票的披露内容。",
       "summaryZh": "Headron 如何结合目标上下文、确定性验证、代理控制和执行......",
       "beginnerScore": 75,
       "beginnerLevel": "值得一看",
@@ -6657,7 +6605,7 @@
       "categoryDesc": "社区讨论与新闻资讯",
       "summary": "Les agents gérés de Gemini tournent désormais sur le harnais antigravity-preview-09-2026 : 40 % de tokens de sortie en moins, plus les API Files et Cr…",
       "titleZh": "Google 托管代理转向 Antigravity 工具：退出令牌减少 40%",
-      "summaryZh": "Gemini 的托管代理现在在 antigravity-preview-09-2026 工具上运行：输出令牌减少 40%，加上 Files 和 Cr API...",
+      "summaryZh": "Les agents gérés de Gemini tournent désormais sur le harnais antigravity-preview-09-2026 : 40 % de tokens de sortie en moins, plus les API Files et Cr…",
       "beginnerScore": 50,
       "beginnerLevel": "可以了解",
       "beginnerEmoji": "⭐",
@@ -6770,60 +6718,6 @@
       "beginnerLevel": "进阶参考",
       "beginnerEmoji": "📌",
       "beginnerReason": "安全研究需要较深基础"
-    },
-    {
-      "name": "Beyond DOM Scraping: Building \"THE LAST TERMINAL\" with WebMCP",
-      "description": "Project Title: THE LAST TERMINAL — WebMCP Escape Room GitHub Repository:...",
-      "url": "https://dev.to/sandeep_chakravartty_219e/beyond-dom-scraping-building-the-last-terminal-with-webmcp-42d6",
-      "source": "Dev.to",
-      "sourceIcon": "📝",
-      "stars": 0,
-      "tags": [
-        "antigravity",
-        "ai",
-        "webmcp",
-        "vibecoding"
-      ],
-      "date": "2026-09-02",
-      "hot": false,
-      "author": "Sandeep Chakravartty",
-      "categoryId": "proxy-api",
-      "categoryLabel": "🔌 API 代理/转换",
-      "categoryDesc": "将 Antigravity 转为标准 API 接口",
-      "summary": "Project Title: THE LAST TERMINAL — WebMCP Escape Room GitHub Repository:...",
-      "titleZh": "超越 DOM 抓取：使用 Web 构建“最后的终端”MCP",
-      "summaryZh": "项目名称：最后的终端 — WebMCP 逃生室 GitHub 存储库：...",
-      "beginnerScore": 40,
-      "beginnerLevel": "可以了解",
-      "beginnerEmoji": "⭐",
-      "beginnerReason": "API 代理偏高级用法"
-    },
-    {
-      "name": "LifeOps: Delegating Outcomes, Not Checklists",
-      "description": "Repository: https://github.com/scha54/All-Things-Agentic-Hackathon Technology Stack: Google ADK,...",
-      "url": "https://dev.to/sandeep_chakravartty_219e/lifeops-delegating-outcomes-not-checklists-d55",
-      "source": "Dev.to",
-      "sourceIcon": "📝",
-      "stars": 0,
-      "tags": [
-        "ai",
-        "productivity",
-        "antigravity",
-        "hackathon"
-      ],
-      "date": "2026-08-31",
-      "hot": false,
-      "author": "Sandeep Chakravartty",
-      "categoryId": "tutorial",
-      "categoryLabel": "📖 教程/文章",
-      "categoryDesc": "教程、指南与技术文章",
-      "summary": "Repository: https://github.com/scha54/All-Things-Agentic-Hackathon Technology Stack: Google ADK,...",
-      "titleZh": "LifeOps：委派结果，而不是清单",
-      "summaryZh": "存储库：https://github.com/scha54/All-Things-Agentic-Hackathon 技术堆栈：Google ADK，...",
-      "beginnerScore": 67,
-      "beginnerLevel": "值得一看",
-      "beginnerEmoji": "⭐⭐",
-      "beginnerReason": "教程对入门帮助最大，内容偏进阶"
     }
   ]
 }
